@@ -1,0 +1,25 @@
+{
+  "pytania":[
+    {
+      "tresc": "Najdłuższa rzeka Polski to?",
+      "opda": "Odra",
+      "opdb": "Wisła",
+      "odpc": "Wołga",
+      "poprawna": 2
+    },
+     {
+      "tresc": "Który z tych pierwiastków jest metalem?",
+      "opda": "Tlen",
+      "opdb": "Żelazo",
+      "odpc": "Hel",
+      "poprawna": 1
+    },
+    {
+      "tresc": "Które zwierzę jest największe na Ziemi?",
+      "opda": "Płetwal błękitny",
+      "opdb": "Słoń afrykański",
+      "odpc": "Żyrafa",
+      "poprawna": 0
+    }
+  ]
+}
